@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Santhosh</title>
+  <link rel="stylesheet" href="style.css">
+  <link class="iconic" rel="icon" href="icon.jpg" type="image">
+</head>
+<body>
+  <div class="popup">
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Imagin<span>3D</span></div>
+      <ul>
+        <li><a href="#home" >Home</a></li>
+        <li><a href="#About">About</a></li>
+        <li><a href="#Skills">Skills</a></li>
+        <li><a href="#Services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="resume.pdf" class="btn">Download CV</a>
+    </nav>
+
+
+  </header>
+
+  <!-- Hero Section -->
+
+  <section class="hero" id="home">
+    <div class="hero-img">
+      <img src="santhoshprofilepic.jpg" alt="Profile">
+    </div>
+    <div class="hero-text">
+      <h3>Hello, I'm</h3>
+      <h1><span class="name">Santhosh R</span></h1>
+      <h2>And I'm a <span class="role"></span></h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Passion for design & code.</p>
+
+      <div class="social">
+        <a href="#"><i class="fa-brands fa-artstation"></i></a>
+        <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+
+      </div>
+      
+
+      <div class="buttons">
+        <a href="#contact" class="btn">Hire Me</a>
+        <a href="#contact" class="btn outline">Contact Me</a>
+      </div>
+    </div>
+
+    
+  </section>
+ 
+  <!-- Stats Section -->
+  <section class="stats">
+    
+    <div class="stat"><h2><span class="counter" data-target="2">0</span>+</h2><p>Years of Experience</p></div>
+    <div class="vertical-line"></div>
+    <div class="stat"><h2><span class="counter" data-target="5">0</span>+</h2><p>Projects Completed</p></div>
+    <div class="vertical-line"></div>
+    <div class="stat"><h2><span class="counter" data-target="5">0</span>+</h2><p>Technologies Mastered</p></div>
+    
+  </section>
+
+  <!--about section-->
+ 
+  <section>
+    <div id="About">
+     <div class="about-container">
+      <div class="about-title">ABOUT ME</div>
+       <div class="about-text">
+      I'm a passionate developer who loves crafting immersive digital experiences.<br>
+      Whether it's building sleek UIs or solving backend puzzles, I thrive on creativity and code.<br>
+      Let's build something extraordinary together.
+       </div>
+    
+    <div class="carding">
+  <div class="card-group">
+    <div class="card-container">
+      <div class="card">
+        <div class="card-front">
+          <img src="fun-3d-cartoon-medieval-man-with-alpha.jpg" alt="Front Image 1">
+          <div class="front-text">This is card 1</div>
+          
+        </div>
+        <div class="card-back">
+          <img src="fun-cartoon-kid-with-rain-gear.jpg" alt="Back Image 1">
+          <a href="#" class="demo-btn">Live Demo</a>
+
+          <div class="card-content">
+            <p class="card-description">this is card details</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card-container">
+      <div class="card">
+        <div class="card-front">
+          <img src="a.planes.portrait-20250329-0001.jpg" alt="Front Image 2">
+        </div>
+        <div class="front-text">This is card 2</div>
+        <div class="card-back">
+          <img src="Indigo 6E.jpg" alt="Back Image 2">
+          <div class="card-content">
+          <p class="card-description">this is card details</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="card-container">
+      <div class="card">
+        <div class="card-front">
+          <div class="front-text">This is card 3</div>
+          <img src="indigo.6e-20250824-0001.jpg" alt="Front Image 3">
+        </div>
+        <div class="card-back">
+          <img src=".jpg" alt="Back Image 3">
+          <div class="card-content">
+          <p class="card-description">this is card details</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<script>
+  document.querySelectorAll('.card').forEach(card => {
+    card.addEventListener('click', () => {
+      card.classList.toggle('flipped');
+    });
+  });
+</script>
+ </section>
+
+ <section>
+<!---my services-->
+<div id="Skills">
+  <div class="about-container">
+  <div class="about-title">Skills</div>
+<div class="video-wrapper">
+  <div class="media-flex">
+  <div class="video-container">
+    <img src="Indigo 6E.jpg" alt="Extra Image 1">
+    <video src="" muted></video>
+    <video src="" muted loop></video>
+  </div>
+
+  <div class="video-container">
+    <img src="a.planes.portrait-20250329-0001.jpg" alt="Video Thumbnail">
+    <video src="video_20250906_182146.mp4" muted loop></video>
+  </div>
+
+  <div class="video-container">
+    <img src="indigo.6e-20250824-0001.jpg" alt="Extra Image 2">
+    <video src="video.mp4" muted loop></video>
+    
+  </div>
+  </div>
+</div>
+
+
+</div>
+
+
+ 
+
+
+</div>
+
+<script>
+  document.querySelectorAll('.video-container, .extra-element').forEach(container => {
+    const video = container.querySelector('video');
+    if (video && video.src) {
+      container.addEventListener('mouseenter', () => {
+        video.play();
+      });
+      container.addEventListener('mouseleave', () => {
+        video.pause();
+        video.currentTime = 0;
+      });
+    }
+  });
+</script>
+</div>
+
+
+
+<div id="Services">
+  <div class="about-container">
+    <div class="about-title">My Services</div>
+
+    <div class="work-list">
+    <div class="work">
+                <img src="santi profile.jpg">
+                <div class="layer"><br><br>
+
+                    <h2>Logo Design</h2><br>
+                    <p>A Customized logo for any business idea can be created in abstract and minimilistic way</p>
+                </div>
+            </div>
+            <div class="work">
+                <img src="Indigo 6E.jpg">
+                <div class="layer">
+
+                    <h2>Logo Design</h2><br>
+                    <p>A Customized logo for any business idea can be created in abstract and minimilistic way</p>
+                </div>
+            </div>
+            <div class="work">
+                <img src="indigo.6e-20250824-0001.jpg">
+                <div class="layer">
+
+                    <h2>Logo Design</h2><br>
+                    <p>A Customized logo for any business idea can be created in abstract and minimilistic way</p>
+                </div>
+            </div>
+            </div>
+    </div>
+  </div>
+</div>
+
+<!--My Works-->
+  <div class="carousel-wrapper">
+    <button class="nav-btn" id="prev">❮</button>
+
+
+
+    <div class="carousel">
+      <div class="carousel-track">
+        <img src="bg1.png" />
+        <img src="bg2.png" />
+        <img src="bg3.png" />
+        <img src="bg4.png" />
+        <img src="bg5.png" />
+        <img src="bg6.png" />
+        <img src="bg7.png" />
+        <img src="bg8.png" />
+        <img src="bg9.png" />
+        <img src="bg10.png" />
+      </div>
+    </div>
+    <div class="fade-left"></div>
+    <div class="fade-right"></div>
+<button class="nav-btn" id="next">❯</button>
+  </div>
+
+<script>
+    const track = document.querySelector(".carousel-track");
+    const images = document.querySelectorAll(".carousel-track img");
+    const prevBtn = document.getElementById("prev");
+    const nextBtn = document.getElementById("next");
+
+    let index = 0;
+    const visibleCount = 3;
+const imageWidth = 250 + 10; // image width + margin (5px on each side)
+    function updateCarousel() {
+      // Wrap around for infinite effect
+      if (index < 0) index = images.length - visibleCount;
+      if (index > images.length - visibleCount) index = 0;
+
+      const offset = index * imageWidth;
+      track.style.transform = `translateX(-${offset}px)`;
+
+      images.forEach((img, i) => img.classList.remove("active"));
+       const middleIndex = index + 1; // middle of the visible 3
+      if (images[middleIndex]) {
+        images[middleIndex].classList.add("active");
+      }
+    }
+
+    prevBtn.addEventListener("click", () => {
+      index--;
+      updateCarousel();
+    });
+
+    nextBtn.addEventListener("click", () => {
+      index++;
+      updateCarousel();
+    });
+
+    window.addEventListener("load", updateCarousel);
+  </script>
+
+<!--contact-->
+<div class="contact-section">
+  
+
+  <div class="contact-left">
+    <div class="about-title">Let's Connect</div>
+    <p>I'm always interested in hearing about new opportunities, whether it's a full-time position, consulting work, or just a chat about technology and design.</p>
+    <div class="contact-item">
+      <div><i class="fas fa-envelope"></i></div>
+      <div class="cent"><span><strong class="info">Email: </strong> santhoshram2004@gmail.com</span></div>
+    </div>
+    <div class="contact-item">
+      <div><i class="fas fa-phone"></i></div>
+      <div class="cent"><span><strong class="info">Phone: </strong> +91 7540072627</span></div>
+    </div>
+    <div class="contact-item">
+      <div><i class="fas fa-map-marker-alt"></i></div>
+      <div class="cent"><span><strong class="info">Location: </strong> Chennai, India</span></div>
+      
+    </div>
+  </div>
+
+  <div class="contact-right">
+    <div class="about-title">Send me a message</div>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <input type="text" placeholder="Subject" required />
+      <textarea class="ta" placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">
+        <span>Send Message</span> ✈️
+      </button>
+    </form>
+  </div>
+
+</div>
+ 
+
+  
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+// Typing Animation
+const roles = ["Animation Developer", "3D Artist", "Freelancer"];
+let roleIndex = 0;
+let charIndex = 0;
+let typingElement = document.querySelector(".role");
+
+function typeEffect() {
+  if (charIndex < roles[roleIndex].length) {
+    typingElement.textContent += roles[roleIndex].charAt(charIndex);
+    charIndex++;
+    setTimeout(typeEffect, 100);
+  } else {
+    setTimeout(eraseEffect, 2000);
+  }
+}
+
+function eraseEffect() {
+  if (charIndex > 0) {
+    typingElement.textContent = roles[roleIndex].substring(0, charIndex - 1);
+    charIndex--;
+    setTimeout(eraseEffect, 50);
+  } else {
+    roleIndex = (roleIndex + 1) % roles.length;
+    setTimeout(typeEffect, 500);
+  }
+}
+
+document.addEventListener("DOMContentLoaded", typeEffect);
+
+// Counter Animation
+const counters = document.querySelectorAll(".counter");
+counters.forEach(counter => {
+  counter.innerText = "0";
+
+  const updateCounter = () => {
+    const target = +counter.getAttribute("data-target");
+    const current = +counter.innerText;
+    const increment = target / 100;
+
+    if (current < target) {
+      counter.innerText = Math.ceil(current + increment);
+      setTimeout(updateCounter, 500);
+    } else {
+      counter.innerText = target;
+    }
+  };
+
+  updateCounter();
+});
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  
+  line-height: 1.6;
+  background: #0f172a;
+  color: #fff;
+}
+.iconic{
+  border-radius: 50%;
+}
+
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: transparent;
+}
+.navbar .logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #fff;
+}
+.navbar .logo span { color: #ec26f6; }
+.navbar ul {
+  display: flex;
+  list-style: none;
+}
+.navbar ul li { margin: 0 15px; }
+.navbar ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+}
+.navbar ul li a.active,
+.navbar ul li a:hover { 
+  color: #11fd44;
+  
+
+ }
+.navbar .btn {
+  background: #ec26f6;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 60px;
+  min-height: 100vh;
+}
+.hero-img img {
+  width: 380px;
+  border-radius: 100%;
+  box-shadow: 0 0 30px #00f95f;
+  animation: glow 2s infinite alternate;
+}
+@keyframes glow {
+  from { box-shadow: 0 0 30px #860ea7; }
+  to { box-shadow: 0 0 50px #38bdf8; }
+}
+.hero-text h1 .name {
+  color: #38bdf8;
+  font-size: 48px;
+}
+.hero-text h2 span {
+  color: #ec26f6;
+  border-right: 2px solid #fff;
+  padding-right: 5px;
+  animation: blink 0.7s infinite;
+}
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+.hero-text .buttons .btn {
+  display: inline-block;
+  margin: 10px;
+  padding: 10px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+}
+.hero-text .btn {
+  background: #00a4eb;
+  color: #120d0d;
+}
+.hero-text .btn.outline {
+
+  border: 2px solid #00a4eb;
+  color: #08161b;
+}
+.hero-text .btn:hover {
+  transform: scale(1.05);
+}
+
+.hero-text .btn.btn.outline:hover {
+  color: #1c06c3;
+}
+
+/* about me*/
+.about-container {
+      text-align: center;
+      padding: 40px;
+      
+     
+    }
+
+  
+
+    .about-title {
+      font-size: 2.5em;
+      margin-bottom: 20px;
+      font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    }
+.about-text {
+      font-size: 1.2em;
+      line-height: 1.6;
+      color: #ccc;
+      
+    }
+
+    /* card */
+
+    .carding{
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+    }
+
+    .card-group{
+      display: flex;
+      gap: 100px;
+    }
+
+    .card-container{
+      perspective: 1000px;
+      width: 400px;
+      height: 500px;
+      padding: 1.5rem;
+
+      
+
+    }
+
+    .card{
+      width: 100%;
+      height: 100%;
+      position: relative;
+      transform-style: preserve-3d;
+      transition: 0.6s;
+      border: 4px solid #fdf8fd;
+      text-align: center; /* Blue border */
+
+      border-radius: 12px;
+
+    }
+
+    .card.flipped {
+  transform: rotateY(180deg);
+}
+
+    .card-front, .card-back{
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      backface-visibility: hidden;
+
+    }
+
+    .front-text{
+      position: absolute;
+      bottom: 10px;
+      left: 50%;
+      transform: translate(-50%);
+      color: #ccc;
+      font-size: 18px;
+      font-weight: bold;
+      background: rgba(0,0,0,0.5);
+      padding: 8px 12px;
+      border-radius: 8px;
+    }
+
+    .card-description{
+      
+      text-align: center;
+  color: #f4eeee;
+  margin-bottom: 0.5rem;
+
+    }
+/* card text inside it(3)*/
+    .card-content {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  padding: 2rem;
+  box-sizing: border-box;
+  border-bottom-left-radius: 16px;
+  border-bottom-right-radius: 18px;
+}
+
+.card-content h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.card-content p {
+  margin: 0.5rem 0;
+  font-size: 0.95rem;
+}
+
+
+
+  .back-text {
+    opacity: 1;
+}
+
+.card-back::after .back-text {
+  opacity: 1;
+}
+
+    .flip-card-back{
+      position: absolute;
+      bottom: 50px;
+      left: 50%;
+      color: #fff;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.5);
+      text-align: center;
+    }
+
+    .card-front img, .card-back img{
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    .card-back{
+        transform: rotateY(180deg);
+    }
+
+    .demo-btn {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #0078D4;
+  color: white;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.demo-btn:hover {
+  background-color: #13cd09;
+}
+
+
+/*  video with img */
+
+.media-flex {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px; /* spacing between elements */
+  margin: 40px 0;
+}
+
+.extra-element img {
+  width: 150px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+
+.video-container {
+      position: relative;
+      width: 320px;
+      height: 180px;
+      cursor: pointer;
+      align-items: center;
+      margin-bottom: 20px;
+      display: flex;
+      justify-content: center;
+      
+    }
+
+    .video-container img,
+    .video-container video {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .video-container video {
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      pointer-events: none;
+    }
+
+    .video-container:hover video {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .video-container:hover img {
+      opacity: 0;
+    }
+
+
+.video-wrapper {
+  display: flex;
+  justify-content: center; /* Horizontal centering */
+  align-items: center;     /* Vertical centering (optional) */
+  width: 100%;
+  margin: 40px 0;          /* Optional spacing */
+}
+
+
+
+
+
+    .work{
+      border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+    
+    }
+
+    .work-list{
+      display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-gap: 40px;
+    margin: 50px;
+    }
+
+    .work img{
+      width: 100%;
+    border-radius: 20px;
+    display: block;
+    transition: transform 0.5s;
+    
+  border-radius: 8px;
+  
+    }
+    .work:hover img{
+    transform: scale(1.1);
+  }
+
+  .layer h2{
+    font-weight: 500;
+    margin-bottom: 20px;
+    color: #eeeeee;
+  }
+
+  /* contact */
+  .contact-section {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 60px;
+  background-color: #9481cd;
+  width: 100%;
+  margin: 100px auto;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  border-radius: 8px;
+}
+.contact-left,.contact-right {
+  flex: 1;
+  min-width: 300px;
+  padding: 20px;
+}
+.contact-section{
+  background-color: rgb(15, 23, 42);
+  flex: 1;
+  min-width: 300px;
+  padding: 20px;
+  display: flex;
+  margin:0;
+  
+  
+}
+
+.contact-left p{
+  margin-bottom: 40px;
+}
+.contact-item{
+  display: flex;
+
+}
+.cent{
+  margin-top:17px;
+  margin-left: 20px;
+}
+.cent:hover{
+  color: #38bdf8;
+}
+
+.info{
+  color: #00f95f;
+  font-size: 21px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+
+
+.contact-left i{
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #3bdf5c, #00B4FF);
+  border-radius: 50%;
+  display: flex;
+  flex-basis: 35%;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+
+}
+.contact-right form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-right input,
+.contact-right textarea {
+  margin-bottom: 15px;
+  padding: 10px;
+  background-color: #1a045b;
+  border: 1px solid #180544;
+  border-radius: 4px;
+}
+
+.contact-right input:hover{
+  background-color: #eeeeee;
+}
+
+
+.ta:hover{
+  background-color: #eeeeee;
+
+}
+
+.contact-right button {
+  background-color: #575c5f;
+  color: rgb(224, 220, 228);
+  border: none;
+  padding: 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.contact-right button:hover {
+  background-color: #32df5d;
+  color: #0f172a;
+}
+.row{
+      display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+   
+}
+
+
+
+/*carousel*/
+.carousel-wrapper {
+  position: relative;
+  width: 800px;
+  margin: auto;
+
+}
+
+
+/* 1. Increase height to accommodate scaled image */
+.carousel {
+height: 320px;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin: auto;
+  padding: 0 10px; /* NEW: adds space between arrows and images */
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%);
+}
+
+
+/* 2. Ensure no clipping when scaling up */
+.carousel-track {
+ display: flex;
+  box-sizing: border-box; /* changed from content-box */
+  transition: transform 0.6s ease;
+
+ /* vertically center images */
+}
+
+.carousel img {
+  width: 250px;
+  height: 280px;
+  margin: 0 5px;
+  object-fit: cover;
+  border-radius: 10px;
+  transform: scale(0.8);
+  transform-origin: center center;
+  transition: transform 0.6s ease, box-shadow 0.6s ease;
+}
+
+.carousel img.active {
+  transform: scale(1.1);
+  z-index: 2;
+}
+
+/* Navigation Buttons */
+.nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 3rem;
+  background: #0f172a;
+  border: none;
+  padding: 0 10px;
+  cursor: pointer;
+  border-radius: 80%;
+  color: white;
+  z-index: 3; /* ⬅️ higher than fade */
+}
+
+
+
+#prev { left: -90px; }
+#next { right: -90px; }
+
+
+
+
+/* Stats */
+.stats {
+  display: flex;
+  justify-content: space-around;
+  padding: 40px 0;
+  background: #1e293b;
+}
+.stats .stat {
+  text-align: center;
+}
+.stats .stat h2 {
+  font-size: 2rem;
+  color: #ec26f6;
+}
+.vertical-line{
+  width: 2px;
+  height: 80px;
+  background-color: #fff;
+  margin-left: 20px;
+}
+
+
+.social{
+  margin: 30px;
+}
+
+.social a{
+  text-decoration: none;
+  font-size: 60px;
+  margin-right: 45px;
+  color: antiquewhite;
+  display: inline-block;
+  transition: transform 0.5s;
+}
+
+.social a:hover{
+  color: rgb(255, 0, 251);
+  transform: translateY(-5px);
+
+}
